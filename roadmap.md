@@ -1,6 +1,6 @@
 # Current tasks
-- [x] Create the complete Crave Burgers single-page demo and exact menu.
-- [x] Add in-memory cart, wing sauce choices, filtering, and Eastern-time hours.
+- [x] Prime Eatery single-page site with the supplied menu.
+- [x] In-memory preview cart, menu filtering, and Eastern-time hours that cross midnight.
 - [x] Check desktop and phone interactions and automated rules.
 
-Launch details left for the owner: real Toast link, restaurant photos/logo, and The Bird’s Nest price.
+Still needed from the owner: the official online ordering URL, and social links if they should appear.

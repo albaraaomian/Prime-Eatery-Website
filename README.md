@@ -1,6 +1,6 @@
-# Crave Burgers
+# Prime Eatery
 
-Demo website for Crave Burgers, a burger restaurant in Dearborn, MI. The site shows the menu, shop photos, hours, and location, and links out to Toast for ordering and to the shop’s Instagram.
+Website for Prime Eatery Burgers & Sandwiches in Dearborn, MI. The site shows the menu, photos, hours, and location, and links out for online ordering when the ordering URL is set.
 
 ## Run locally
 

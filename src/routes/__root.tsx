@@ -11,6 +11,7 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
+import { businessName, metaDescription, pageTitle } from "../lib/menu";
 
 function NotFoundComponent() {
   return (
@@ -80,11 +81,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Crave Burgers" },
-      { name: "description", content: "Fresh smash burgers and hand-cut fries in Dearborn, Michigan." },
-      { name: "author", content: "Crave Burgers" },
-      { property: "og:title", content: "Crave Burgers" },
-      { property: "og:description", content: "Fresh smash burgers and hand-cut fries in Dearborn, Michigan." },
+      { title: pageTitle },
+      { name: "description", content: metaDescription },
+      { name: "author", content: businessName },
+      { property: "og:title", content: pageTitle },
+      { property: "og:description", content: metaDescription },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       
