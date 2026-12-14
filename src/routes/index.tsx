@@ -32,6 +32,19 @@ export const Route = createFileRoute('/')({
 
 const slug = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
+function HeroFilm() {
+  const videoRef = useRef<HTMLVideoElement>(null);
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) video.pause();
+  }, []);
+  return <div className="hero-visual">
+    <video ref={videoRef} src="/videos/prime-hero.mp4" poster="/videos/prime-hero-poster.jpg" autoPlay muted loop playsInline aria-label="Film of Prime Eatery burgers, wings, and wraps" />
+    <div className="fresh-stamp">BIG<br /><span>FLAVOR</span><br />DAILY</div>
+  </div>;
+}
+
 const shopPhotos: { src: string; alt: string; caption?: string }[] = [
   { src: '/photos/shop-table.jpg', alt: 'Table of Prime Eatery food, including a wrap, rice, and burgers' },
   { src: '/photos/shop-wings.jpg', alt: 'Glazed bone-in chicken wings' },
@@ -120,7 +133,7 @@ function Index() {
           <div className={`status-pill ${status?.open ? 'is-open' : ''}`}><span />{status ? status.label : 'Hours in Eastern time'}</div>
           <div className="hero-facts"><Clock3 size={15} /> Late night · see hours <span className="fact-divider">·</span><MapPin size={15} /><span>13530 Michigan Ave #120, Dearborn</span></div>
         </div>
-        <div className="hero-visual"><img src="/photos/mexicana-burger.jpg" alt="Mexicana Burger with a Cheetos-coated bun, cheese, and jalapeño" /><div className="fresh-stamp">BIG<br /><span>FLAVOR</span><br />DAILY</div></div>
+        <HeroFilm />
       </section>
       <div className="promise-strip"><div className="container"><span><Flame size={17} /> Smash burgers</span><span><Check size={18} /> Rice bowls</span><span><Utensils size={17} /> Wings and wraps</span><span><MapPin size={17} /> Dearborn, Michigan</span></div></div>
       <section className="featured container" id="featured"><div className="section-heading"><div><div className="eyebrow">MOST LIKED</div><h2>Featured favorites.</h2></div><a className="text-link" href="#menu">Explore the full menu <ArrowRight size={17} /></a></div>
